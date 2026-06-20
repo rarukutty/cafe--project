@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kitchen Display System - Cafe POS</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-[#0F172A] min-h-screen">
+    <div class="p-6">
+        <!-- Header -->
+        <div class="flex items-center justify-between mb-6">
+            <div>
+                <h1 class="text-3xl font-bold text-white tracking-tight">Kitchen Display System</h1>
+                <p class="text-[#94A3B8] text-sm">Real-time order tracking</p>
+            </div>
+            <div class="flex items-center gap-4">
+                <div class="flex items-center gap-2 bg-[#1E293B] px-3 py-2 rounded-lg">
+                    <div class="w-2 h-2 rounded-full bg-[#22C55E] animate-pulse"></div>
+                    <span class="text-[#94A3B8] text-sm font-medium">Live</span>
+                </div>
+                <a href="/pos" class="text-sm text-[#94A3B8] hover:text-white font-medium">POS</a>
+                <a href="/dashboard" class="text-sm text-[#94A3B8] hover:text-white font-medium">Dashboard</a>
+            </div>
+        </div>
+        
+        <!-- Filter Tabs -->
+        <div class="flex gap-2 mb-6">
+            <button onclick="filterOrders('all')" class="filter-tab px-4 py-2 rounded-lg bg-[#F97316] text-white font-semibold text-sm shadow-sm">All</button>
+            <button onclick="filterOrders('pending')" class="filter-tab px-4 py-2 rounded-lg bg-[#1E293B] text-[#94A3B8] font-semibold text-sm hover:bg-[#334155] transition">Pending</button>
+            <button onclick="filterOrders('preparing')" class="filter-tab px-4 py-2 rounded-lg bg-[#1E293B] text-[#94A3B8] font-semibold text-sm hover:bg-[#334155] transition">Preparing</button>
+            <button onclick="filterOrders('completed')" class="filter-tab px-4 py-2 rounded-lg bg-[#1E293B] text-[#94A3B8] font-semibold text-sm hover:bg-[#334155] transition">Completed</button>
+        </div>
+        
+        <!-- Orders Grid -->
+        <div id="ordersGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
+        </div>
+    </div>
+    
+    <script src="js/kitchen.js"></script>
+</body>
+</html>

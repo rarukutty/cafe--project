@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <rect fill="#C8E6C9" width="200" height="200"/>
+  <circle cx="100" cy="100" r="75" fill="#81C784"/>
+  <circle cx="100" cy="100" r="55" fill="#A5D6A7"/>
+  <text x="100" y="105" font-family="Arial" font-size="14" fill="#2E7D32" text-anchor="middle" font-weight="bold">Green Tea</text>
+</svg>

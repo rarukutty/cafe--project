@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order - Cafe POS</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-[#F8FAFC] min-h-screen">
+    <div class="max-w-2xl mx-auto p-4">
+        <!-- Header -->
+        <div class="text-center py-6">
+            <h1 class="text-2xl font-bold text-[#0F172A]">Cafe Menu</h1>
+            <p class="text-[#64748B]" id="tableInfo">Loading...</p>
+        </div>
+        
+        <!-- Search -->
+        <div class="mb-4">
+            <input type="text" id="searchInput" class="input-field" placeholder="Search menu..." oninput="filterProducts()">
+        </div>
+        
+        <!-- Category Tabs -->
+        <div class="flex gap-2 mb-4 overflow-x-auto pb-2">
+            <button onclick="filterByCategory('')" class="category-tab px-4 py-2 rounded-xl bg-[#F97316] text-white font-semibold whitespace-nowrap text-sm">All</button>
+        </div>
+        
+        <!-- Product Grid -->
+        <div id="productGrid" class="grid grid-cols-2 gap-3 mb-24">
+        </div>
+        
+        <!-- Floating Cart Button -->
+        <div id="cartButton" class="fixed bottom-4 left-4 right-4 max-w-2xl mx-auto hidden">
+            <button onclick="showCart()" class="w-full btn-primary py-4 flex items-center justify-between px-6">
+                <span class="font-semibold">View Cart</span>
+                <span id="cartCount" class="bg-white text-[#F97316] px-3 py-1 rounded-full font-bold">0 items</span>
+            </button>
+        </div>
+    </div>
+    
+    <!-- Cart Modal -->
+    <div id="cartModal" class="fixed inset-0 bg-black/50 flex items-end justify-center z-50 hidden">
+        <div class="bg-white w-full max-w-2xl rounded-t-3xl max-h-[80vh] overflow-hidden">
+            <div class="p-6 border-b border-[#E2E8F0] flex items-center justify-between">
+                <h2 class="text-xl font-bold text-[#0F172A]">Your Order</h2>
+                <button onclick="hideCart()" class="text-[#64748B] hover:text-[#0F172A] text-2xl">&times;</button>
+            </div>
+            
+            <div id="cartItems" class="overflow-y-auto p-6 space-y-4 max-h-[40vh]">
+            </div>
+            
+            <!-- Coupon -->
+            <div class="p-4 border-t border-[#E2E8F0]">
+                <div class="flex gap-2">
+                    <input type="text" id="couponInput" class="input-field flex-1" placeholder="Coupon code">
+                    <button onclick="applyCoupon()" class="btn-secondary">Apply</button>
+                </div>
+                <div id="couponMessage" class="mt-2 text-sm"></div>
+            </div>
+            
+            <!-- Summary -->
+            <div class="p-6 border-t border-[#E2E8F0] space-y-3">
+                <div class="flex justify-between text-[#64748B]">
+                    <span>Subtotal</span>
+                    <span id="subtotal">₹0</span>
+                </div>
+                <div class="flex justify-between text-[#64748B]">
+                    <span>Tax</span>
+                    <span id="tax">₹0</span>
+                </div>
+                <div class="flex justify-between text-[#64748B]" id="discountRow" style="display: none;">
+                    <span>Discount</span>
+                    <span id="discount" class="text-[#22C55E]">-₹0</span>
+                </div>
+                <div class="flex justify-between text-xl font-bold text-[#0F172A] pt-3 border-t border-[#E2E8F0]">
+                    <span>Total</span>
+                    <span id="total">₹0</span>
+                </div>
+                
+                <button onclick="placeOrder()" class="w-full btn-primary py-4 mt-4">Place Order</button>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Order Success Modal -->
+    <div id="successModal" class="fixed inset-0 bg-black/50 flex items-center justify-center z-50 hidden">
+        <div class="card p-8 max-w-md w-full mx-4 text-center">
+            <div class="w-20 h-20 bg-[#22C55E] rounded-full flex items-center justify-center mx-auto mb-4">
+                <svg class="w-10 h-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+                </svg>
+            </div>
+            <h3 class="text-2xl font-bold text-[#0F172A] mb-2">Order Placed!</h3>
+            <p class="text-[#64748B] mb-4">Your order has been sent to the kitchen</p>
+            <p class="text-[#F97316] font-bold text-xl mb-6" id="orderIdDisplay"></p>
+            <button onclick="closeSuccessModal()" class="btn-primary w-full py-3">Continue Ordering</button>
+        </div>
+    </div>
+    
+    <script src="js/qr-order.js"></script>
+</body>
+</html>

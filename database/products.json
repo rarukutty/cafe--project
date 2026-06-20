@@ -1,0 +1,282 @@
+[
+  {
+    "id": 1,
+    "name": "Cappuccino",
+    "image": "/images/cappuccino.jpg",
+    "category": "Coffee",
+    "price": 180,
+    "tax": 18,
+    "description": "Rich espresso with steamed milk foam",
+    "unit": "cup"
+  },
+  {
+    "id": 2,
+    "name": "Latte",
+    "image": "/images/latte.jpg",
+    "category": "Coffee",
+    "price": 160,
+    "tax": 16,
+    "description": "Smooth espresso with steamed milk",
+    "unit": "cup"
+  },
+  {
+    "id": 3,
+    "name": "Espresso",
+    "image": "/images/espresso.jpg",
+    "category": "Coffee",
+    "price": 120,
+    "tax": 12,
+    "description": "Strong concentrated coffee",
+    "unit": "shot"
+  },
+  {
+    "id": 4,
+    "name": "Americano",
+    "image": "/images/americano.jpg",
+    "category": "Coffee",
+    "price": 130,
+    "tax": 13,
+    "description": "Espresso with hot water",
+    "unit": "cup"
+  },
+  {
+    "id": 5,
+    "name": "Mocha",
+    "image": "/images/mocha.jpg",
+    "category": "Coffee",
+    "price": 190,
+    "tax": 19,
+    "description": "Chocolate espresso with milk",
+    "unit": "cup"
+  },
+  {
+    "id": 6,
+    "name": "Cold Coffee",
+    "image": "/images/cold-coffee.jpg",
+    "category": "Coffee",
+    "price": 150,
+    "tax": 15,
+    "description": "Chilled coffee with ice",
+    "unit": "glass"
+  },
+  {
+    "id": 7,
+    "name": "Iced Americano",
+    "image": "/images/iced-americano.jpg",
+    "category": "Coffee",
+    "price": 140,
+    "tax": 14,
+    "description": "Espresso over ice",
+    "unit": "glass"
+  },
+  {
+    "id": 8,
+    "name": "Green Tea",
+    "image": "/images/green-tea.jpg",
+    "category": "Tea",
+    "price": 80,
+    "tax": 8,
+    "description": "Fresh green tea leaves",
+    "unit": "cup"
+  },
+  {
+    "id": 9,
+    "name": "Masala Tea",
+    "image": "/images/masala-tea.jpg",
+    "category": "Tea",
+    "price": 70,
+    "tax": 7,
+    "description": "Spiced Indian tea",
+    "unit": "cup"
+  },
+  {
+    "id": 10,
+    "name": "Lemon Tea",
+    "image": "/images/lemon-tea.jpg",
+    "category": "Tea",
+    "price": 75,
+    "tax": 7,
+    "description": "Tea with fresh lemon",
+    "unit": "cup"
+  },
+  {
+    "id": 11,
+    "name": "Classic Burger",
+    "image": "/images/burger.jpg",
+    "category": "Snacks",
+    "price": 250,
+    "tax": 25,
+    "description": "Beef patty with fresh vegetables",
+    "unit": "piece"
+  },
+  {
+    "id": 12,
+    "name": "Cheese Burger",
+    "image": "/images/cheese-burger.jpg",
+    "category": "Snacks",
+    "price": 280,
+    "tax": 28,
+    "description": "Beef patty with melted cheese",
+    "unit": "piece"
+  },
+  {
+    "id": 13,
+    "name": "French Fries",
+    "image": "/images/fries.jpg",
+    "category": "Snacks",
+    "price": 120,
+    "tax": 12,
+    "description": "Crispy golden fries",
+    "unit": "plate"
+  },
+  {
+    "id": 14,
+    "name": "Club Sandwich",
+    "image": "/images/sandwich.jpg",
+    "category": "Snacks",
+    "price": 220,
+    "tax": 22,
+    "description": "Triple layer sandwich",
+    "unit": "piece"
+  },
+  {
+    "id": 15,
+    "name": "Garlic Bread",
+    "image": "/images/garlic-bread.jpg",
+    "category": "Snacks",
+    "price": 140,
+    "tax": 14,
+    "description": "Toasted bread with garlic butter",
+    "unit": "piece"
+  },
+  {
+    "id": 16,
+    "name": "Chicken Nuggets",
+    "image": "/images/nuggets.jpg",
+    "category": "Snacks",
+    "price": 180,
+    "tax": 18,
+    "description": "Crispy chicken nuggets",
+    "unit": "piece"
+  },
+  {
+    "id": 17,
+    "name": "Chocolate Cake",
+    "image": "/images/chocolate-cake.jpg",
+    "category": "Desserts",
+    "price": 180,
+    "tax": 18,
+    "description": "Rich chocolate layer cake",
+    "unit": "slice"
+  },
+  {
+    "id": 18,
+    "name": "Cheesecake",
+    "image": "/images/cheesecake.jpg",
+    "category": "Desserts",
+    "price": 200,
+    "tax": 20,
+    "description": "Creamy New York style",
+    "unit": "slice"
+  },
+  {
+    "id": 19,
+    "name": "Brownie",
+    "image": "/images/brownie.jpg",
+    "category": "Desserts",
+    "price": 150,
+    "tax": 15,
+    "description": "Fudgy chocolate brownie",
+    "unit": "piece"
+  },
+  {
+    "id": 20,
+    "name": "Donut",
+    "image": "/images/donut.jpg",
+    "category": "Desserts",
+    "price": 90,
+    "tax": 9,
+    "description": "Glazed donut",
+    "unit": "piece"
+  },
+  {
+    "id": 21,
+    "name": "Muffin",
+    "image": "/images/muffin.jpg",
+    "category": "Desserts",
+    "price": 110,
+    "tax": 11,
+    "description": "Fresh baked muffin",
+    "unit": "piece"
+  },
+  {
+    "id": 22,
+    "name": "Fresh Orange Juice",
+    "image": "/images/orange-juice.jpg",
+    "category": "Beverages",
+    "price": 100,
+    "tax": 10,
+    "description": "Freshly squeezed oranges",
+    "unit": "glass"
+  },
+  {
+    "id": 23,
+    "name": "Coca Cola",
+    "image": "/images/coke.jpg",
+    "category": "Beverages",
+    "price": 60,
+    "tax": 6,
+    "description": "Classic cola",
+    "unit": "can"
+  },
+  {
+    "id": 24,
+    "name": "Pepsi",
+    "image": "/images/pepsi.jpg",
+    "category": "Beverages",
+    "price": 60,
+    "tax": 6,
+    "description": "Refreshing cola",
+    "unit": "can"
+  },
+  {
+    "id": 25,
+    "name": "Chocolate Milkshake",
+    "image": "/images/milkshake.jpg",
+    "category": "Beverages",
+    "price": 160,
+    "tax": 16,
+    "description": "Creamy chocolate shake",
+    "unit": "glass"
+  },
+  {
+    "id": 26,
+    "name": "Vanilla Milkshake",
+    "image": "/images/vanilla-shake.jpg",
+    "category": "Beverages",
+    "price": 150,
+    "tax": 15,
+    "description": "Classic vanilla shake",
+    "unit": "glass"
+  },
+  {
+    "id": 27,
+    "name": "Strawberry Milkshake",
+    "image": "/images/strawberry-shake.jpg",
+    "category": "Beverages",
+    "price": 160,
+    "tax": 16,
+    "description": "Fresh strawberry shake",
+    "unit": "glass"
+  },
+  {
+    "id": 28,
+    "name": "Water Bottle",
+    "image": "/images/water.jpg",
+    "category": "Beverages",
+    "price": 30,
+    "tax": 3,
+    "description": "Mineral water",
+    "unit": "bottle"
+  }
+]

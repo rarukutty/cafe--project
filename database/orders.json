@@ -1,0 +1,130 @@
+[
+  {
+    "id": "73f341de-db23-4b8f-af00-e9e4a330018a",
+    "status": "pending",
+    "items": [
+      {
+        "productId": 7,
+        "name": "Cheese Burger",
+        "price": 280,
+        "tax": 28,
+        "image": "/images/cheese-burger.jpg",
+        "quantity": 8
+      },
+      {
+        "productId": 6,
+        "name": "Classic Burger",
+        "price": 250,
+        "tax": 25,
+        "image": "/images/burger.jpg",
+        "quantity": 20
+      }
+    ],
+    "tableId": 1,
+    "total": 7964,
+    "subtotal": 7240,
+    "tax": 724,
+    "discount": 0,
+    "coupon": null,
+    "paymentMethod": "cash",
+    "paymentStatus": "pending",
+    "createdAt": "2026-06-20T10:32:34.063Z",
+    "updatedAt": "2026-06-20T10:32:34.063Z"
+  },
+  {
+    "id": "03c9f9a4-0c06-417d-93b5-514be82b4449",
+    "status": "pending",
+    "items": [
+      {
+        "productId": 11,
+        "name": "Cheesecake",
+        "price": 200,
+        "tax": 20,
+        "image": "/images/cheesecake.jpg",
+        "quantity": 1
+      }
+    ],
+    "tableId": 1,
+    "total": 220,
+    "subtotal": 200,
+    "tax": 20,
+    "discount": 0,
+    "coupon": null,
+    "paymentMethod": "card",
+    "paymentStatus": "pending",
+    "createdAt": "2026-06-20T10:32:55.637Z",
+    "updatedAt": "2026-06-20T10:32:55.637Z"
+  },
+  {
+    "id": "bd14f9dd-8ee8-4e46-a95c-d69320a412fb",
+    "status": "pending",
+    "items": [
+      {
+        "productId": 11,
+        "name": "Cheesecake",
+        "price": 200,
+        "tax": 20,
+        "image": "/images/cheesecake.jpg",
+        "quantity": 1
+      }
+    ],
+    "tableId": 1,
+    "total": 220,
+    "subtotal": 200,
+    "tax": 20,
+    "discount": 0,
+    "coupon": null,
+    "paymentMethod": "card",
+    "paymentStatus": "pending",
+    "createdAt": "2026-06-20T10:35:25.670Z",
+    "updatedAt": "2026-06-20T10:35:25.670Z"
+  },
+  {
+    "id": "c6e80799-3d35-4f8f-8014-78658fd1bc57",
+    "status": "pending",
+    "items": [
+      {
+        "productId": 3,
+        "name": "Espresso",
+        "price": 120,
+        "tax": 12,
+        "image": "/images/espresso.jpg",
+        "quantity": 5
+      },
+      {
+        "productId": 10,
+        "name": "Chocolate Cake",
+        "price": 180,
+        "tax": 18,
+        "image": "/images/chocolate-cake.jpg",
+        "quantity": 2
+      },
+      {
+        "productId": 12,
+        "name": "Fresh Orange Juice",
+        "price": 100,
+        "tax": 10,
+        "image": "/images/orange-juice.jpg",
+        "quantity": 1
+      },
+      {
+        "productId": 8,
+        "name": "French Fries",
+        "price": 120,
+        "tax": 12,
+        "image": "/images/fries.jpg",
+        "quantity": 1
+      }
+    ],
+    "tableId": 4,
+    "total": 1298,
+    "subtotal": 1180,
+    "tax": 118,
+    "discount": 0,
+    "coupon": null,
+    "paymentMethod": "card",
+    "paymentStatus": "pending",
+    "createdAt": "2026-06-20T10:51:10.807Z",
+    "updatedAt": "2026-06-20T10:51:10.807Z"
+  }
+]

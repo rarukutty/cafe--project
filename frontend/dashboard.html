@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - Cafe POS</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-[#F8FAFC] min-h-screen">
+    <div class="flex">
+        <!-- Sidebar -->
+        <div class="w-64 bg-white border-r border-[#E2E8F0] min-h-screen p-6">
+            <h1 class="text-2xl font-bold text-[#0F172A] mb-8">Cafe POS</h1>
+            
+            <nav class="space-y-2">
+                <a href="/dashboard" class="flex items-center gap-3 px-4 py-3 rounded-xl bg-[#F97316]/10 text-[#F97316] font-semibold">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"></path></svg>
+                    Dashboard
+                </a>
+                <a href="/pos" class="flex items-center gap-3 px-4 py-3 rounded-xl text-[#64748B] hover:bg-[#F8FAFC] font-semibold">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z"></path></svg>
+                    POS Terminal
+                </a>
+                <a href="/kitchen" class="flex items-center gap-3 px-4 py-3 rounded-xl text-[#64748B] hover:bg-[#F8FAFC] font-semibold">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path></svg>
+                    Kitchen
+                </a>
+            </nav>
+            
+            <div class="mt-8 pt-8 border-t border-[#E2E8F0]">
+                <button onclick="logout()" class="flex items-center gap-3 px-4 py-3 rounded-xl text-[#EF4444] hover:bg-[#FEF2F2] font-semibold w-full">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 16l4-4m0 0l-4-4m4 4H7m6 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3V7a3 3 0 013-3h4a3 3 0 013 3v1"></path></svg>
+                    Logout
+                </button>
+            </div>
+        </div>
+        
+        <!-- Main Content -->
+        <div class="flex-1 p-8">
+            <div class="mb-8">
+                <h1 class="text-3xl font-bold text-[#0F172A]">Dashboard</h1>
+                <p class="text-[#64748B]">Overview of your cafe performance</p>
+            </div>
+            
+            <!-- Stats Cards -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
+                <div class="card p-6">
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="text-[#64748B]">Total Orders</span>
+                        <div class="w-10 h-10 rounded-lg bg-[#F97316]/10 flex items-center justify-center">
+                            <svg class="w-5 h-5 text-[#F97316]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"></path></svg>
+                        </div>
+                    </div>
+                    <p class="text-3xl font-bold text-[#0F172A]" id="totalOrders">0</p>
+                </div>
+                
+                <div class="card p-6">
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="text-[#64748B]">Total Revenue</span>
+                        <div class="w-10 h-10 rounded-lg bg-[#22C55E]/10 flex items-center justify-center">
+                            <svg class="w-5 h-5 text-[#22C55E]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path></svg>
+                        </div>
+                    </div>
+                    <p class="text-3xl font-bold text-[#0F172A]" id="totalRevenue">₹0</p>
+                </div>
+                
+                <div class="card p-6">
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="text-[#64748B]">Avg Order Value</span>
+                        <div class="w-10 h-10 rounded-lg bg-[#3B82F6]/10 flex items-center justify-center">
+                            <svg class="w-5 h-5 text-[#3B82F6]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"></path></svg>
+                        </div>
+                    </div>
+                    <p class="text-3xl font-bold text-[#0F172A]" id="avgOrderValue">₹0</p>
+                </div>
+                
+                <div class="card p-6">
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="text-[#64748B]">Active Tables</span>
+                        <div class="w-10 h-10 rounded-lg bg-[#8B5CF6]/10 flex items-center justify-center">
+                            <svg class="w-5 h-5 text-[#8B5CF6]" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+                        </div>
+                    </div>
+                    <p class="text-3xl font-bold text-[#0F172A]" id="activeTables">0</p>
+                </div>
+            </div>
+            
+            <!-- Charts Row -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-8">
+                <!-- Sales Trend -->
+                <div class="card p-6">
+                    <h3 class="text-lg font-bold text-[#0F172A] mb-4">Sales Trend</h3>
+                    <div id="salesChart" class="h-64 flex items-end gap-2">
+                    </div>
+                </div>
+                
+                <!-- Category Revenue -->
+                <div class="card p-6">
+                    <h3 class="text-lg font-bold text-[#0F172A] mb-4">Category Revenue</h3>
+                    <div id="categoryChart" class="space-y-3">
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Top Products & Recent Orders -->
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+                <!-- Top Products -->
+                <div class="card p-6">
+                    <h3 class="text-lg font-bold text-[#0F172A] mb-4">Top Products</h3>
+                    <div id="topProducts" class="space-y-3">
+                    </div>
+                </div>
+                
+                <!-- Recent Orders -->
+                <div class="card p-6">
+                    <h3 class="text-lg font-bold text-[#0F172A] mb-4">Recent Orders</h3>
+                    <div id="recentOrders" class="space-y-3">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <script src="js/dashboard.js"></script>
+</body>
+</html>

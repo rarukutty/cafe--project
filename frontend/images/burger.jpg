@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <rect fill="#FFCC80" width="200" height="200"/>
+  <ellipse cx="100" cy="70" rx="70" ry="20" fill="#8D6E63"/>
+  <ellipse cx="100" cy="100" rx="70" ry="15" fill="#4CAF50"/>
+  <ellipse cx="100" cy="115" rx="70" ry="15" fill="#FF9800"/>
+  <ellipse cx="100" cy="130" rx="70" ry="15" fill="#8D6E63"/>
+  <text x="100" y="170" font-family="Arial" font-size="16" fill="#5D4037" text-anchor="middle" font-weight="bold">Burger</text>
+</svg>

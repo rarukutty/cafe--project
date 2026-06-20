@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>POS Terminal - Cafe POS</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-[#F8FAFC] min-h-screen">
+    <div class="flex h-screen">
+        <!-- Left Panel - Products -->
+        <div class="flex-1 flex flex-col p-6 overflow-hidden">
+            <!-- Header -->
+            <div class="flex items-center justify-between mb-6">
+                <div>
+                    <h1 class="text-2xl font-bold text-[#0F172A] tracking-tight">POS Terminal</h1>
+                    <p class="text-[#64748B] text-sm">Select table and add items</p>
+                </div>
+                <div class="flex items-center gap-4">
+                    <div class="card px-4 py-2 shadow-sm">
+                        <span class="text-sm text-[#64748B]">Table:</span>
+                        <select id="tableSelect" class="ml-2 font-semibold text-[#0F172A] bg-transparent border-none focus:outline-none cursor-pointer">
+                            <option value="">Select Table</option>
+                        </select>
+                    </div>
+                    <a href="/dashboard" class="text-sm text-[#64748B] hover:text-[#0F172A] font-medium">Dashboard</a>
+                    <button onclick="logout()" class="text-sm text-[#EF4444] hover:text-[#DC2626] font-medium">Logout</button>
+                </div>
+            </div>
+            
+            <!-- Search -->
+            <div class="mb-6">
+                <input type="text" id="searchInput" class="input-field" placeholder="Search products..." oninput="filterProducts()">
+            </div>
+            
+            <!-- Category Tabs -->
+            <div class="flex gap-2 mb-6 overflow-x-auto pb-2">
+                <button onclick="filterByCategory('')" class="category-tab px-4 py-2 rounded-xl bg-[#F97316] text-white font-semibold whitespace-nowrap text-sm shadow-sm">All</button>
+            </div>
+            
+            <!-- Product Grid -->
+            <div id="productGrid" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 overflow-y-auto flex-1">
+            </div>
+        </div>
+        
+        <!-- Right Panel - Cart -->
+        <div class="w-96 bg-white border-l border-[#E2E8F0] flex flex-col shadow-lg">
+            <div class="p-6 border-b border-[#E2E8F0]">
+                <h2 class="text-xl font-bold text-[#0F172A] tracking-tight">Current Order</h2>
+            </div>
+            
+            <!-- Cart Items -->
+            <div id="cartItems" class="flex-1 overflow-y-auto p-6 space-y-3">
+                <div class="text-center text-[#64748B] py-8">
+                    <p class="text-sm">No items in cart</p>
+                </div>
+            </div>
+            
+            <!-- Coupon -->
+            <div class="p-4 border-t border-[#E2E8F0] bg-[#F8FAFC]">
+                <div class="flex gap-2">
+                    <input type="text" id="couponInput" class="input-field flex-1 text-sm" placeholder="Coupon code">
+                    <button onclick="applyCoupon()" class="btn-secondary text-sm px-4">Apply</button>
+                </div>
+                <div id="couponMessage" class="mt-2 text-sm"></div>
+            </div>
+            
+            <!-- Summary -->
+            <div class="p-6 border-t border-[#E2E8F0] space-y-3 bg-white">
+                <div class="flex justify-between text-sm text-[#64748B]">
+                    <span>Subtotal</span>
+                    <span id="subtotal" class="font-medium">₹0</span>
+                </div>
+                <div class="flex justify-between text-sm text-[#64748B]">
+                    <span>Tax</span>
+                    <span id="tax" class="font-medium">₹0</span>
+                </div>
+                <div class="flex justify-between text-sm text-[#64748B]" id="discountRow" style="display: none;">
+                    <span>Discount</span>
+                    <span id="discount" class="font-medium text-[#22C55E]">-₹0</span>
+                </div>
+                <div class="flex justify-between text-xl font-bold text-[#0F172A] pt-3 border-t border-[#E2E8F0]">
+                    <span>Total</span>
+                    <span id="total">₹0</span>
+                </div>
+                
+                <!-- Payment Methods -->
+                <div class="pt-4 space-y-2">
+                    <button onclick="showCashPayment()" class="w-full btn-primary py-3 text-sm font-semibold shadow-sm">Cash Payment</button>
+                    <button onclick="showCardPayment()" class="w-full btn-secondary py-3 text-sm font-semibold shadow-sm">Card Payment</button>
+                    <button onclick="showUPIQR()" class="w-full bg-[#22C55E] text-white py-3 rounded-xl font-semibold hover:bg-[#16A34A] transition shadow-sm text-sm">UPI QR</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Payment Modal -->
+    <div id="paymentModal" class="fixed inset-0 bg-black/50 flex items-center justify-center hidden z-50 backdrop-blur-sm">
+        <div class="card p-8 max-w-md w-full mx-4 shadow-2xl">
+            <h3 class="text-xl font-bold text-[#0F172A] mb-4" id="paymentModalTitle">Payment</h3>
+            <div id="paymentModalContent"></div>
+            <button onclick="closePaymentModal()" class="mt-4 w-full btn-secondary">Close</button>
+        </div>
+    </div>
+    
+    <script src="js/pos.js"></script>
+</body>
+</html>

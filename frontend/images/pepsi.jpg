@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <rect fill="#0D47A1" width="200" height="200"/>
+  <rect x="70" y="40" width="60" height="120" rx="10" fill="#1976D2"/>
+  <rect x="70" y="40" width="60" height="20" rx="10" fill="#E53935"/>
+  <text x="100" y="95" font-family="Arial" font-size="12" fill="#FFF" text-anchor="middle" font-weight="bold">Pepsi</text>
+</svg>

@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "code": "WELCOME10",
+    "type": "percentage",
+    "value": 10,
+    "minOrder": 200,
+    "active": true
+  },
+  {
+    "id": 2,
+    "code": "FLAT50",
+    "type": "fixed",
+    "value": 50,
+    "minOrder": 300,
+    "active": true
+  }
+]

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <rect fill="#FFB74D" width="200" height="200"/>
+  <rect x="60" y="50" width="15" height="100" rx="5" fill="#FF9800"/>
+  <rect x="80" y="40" width="15" height="110" rx="5" fill="#FFB74D"/>
+  <rect x="100" y="45" width="15" height="105" rx="5" fill="#FF9800"/>
+  <rect x="120" y="35" width="15" height="115" rx="5" fill="#FFB74D"/>
+  <rect x="140" y="50" width="15" height="100" rx="5" fill="#FF9800"/>
+  <text x="100" y="175" font-family="Arial" font-size="16" fill="#E65100" text-anchor="middle" font-weight="bold">Fries</text>
+</svg>

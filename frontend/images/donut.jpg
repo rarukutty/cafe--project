@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <rect fill="#F8BBD0" width="200" height="200"/>
+  <circle cx="100" cy="100" r="70" fill="#F48FB1"/>
+  <circle cx="100" cy="100" r="50" fill="#F06292"/>
+  <circle cx="100" cy="100" r="25" fill="#F8BBD0"/>
+  <text x="100" y="165" font-family="Arial" font-size="14" fill="#C2185B" text-anchor="middle" font-weight="bold">Donut</text>
+</svg>

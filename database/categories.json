@@ -1,0 +1,27 @@
+[
+  {
+    "id": 1,
+    "name": "Coffee",
+    "color": "#8B4513"
+  },
+  {
+    "id": 2,
+    "name": "Tea",
+    "color": "#228B22"
+  },
+  {
+    "id": 3,
+    "name": "Snacks",
+    "color": "#FF6347"
+  },
+  {
+    "id": 4,
+    "name": "Desserts",
+    "color": "#FF69B4"
+  },
+  {
+    "id": 5,
+    "name": "Beverages",
+    "color": "#4169E1"
+  }
+]

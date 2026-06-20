@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <rect fill="#FFF9C4" width="200" height="200"/>
+  <circle cx="100" cy="100" r="75" fill="#FFF176"/>
+  <circle cx="100" cy="100" r="55" fill="#FFEE58"/>
+  <text x="100" y="105" font-family="Arial" font-size="14" fill="#F57F17" text-anchor="middle" font-weight="bold">Lemon Tea</text>
+</svg>

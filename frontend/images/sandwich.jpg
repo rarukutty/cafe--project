@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <rect fill="#F5F5DC" width="200" height="200"/>
+  <rect x="40" y="60" width="120" height="80" rx="10" fill="#DEB887"/>
+  <rect x="45" y="65" width="110" height="20" rx="5" fill="#8B4513"/>
+  <rect x="45" y="90" width="110" height="15" rx="5" fill="#228B22"/>
+  <rect x="45" y="110" width="110" height="15" rx="5" fill="#FF6347"/>
+  <text x="100" y="165" font-family="Arial" font-size="14" fill="#5D4037" text-anchor="middle" font-weight="bold">Club Sandwich</text>
+</svg>
